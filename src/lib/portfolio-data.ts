@@ -46,16 +46,17 @@ export const PROFILE = {
   dataScienceTopics: ['Statistika', 'Data Analysis', 'Machine Learning']
 } as const
 
-export function getVideoSrc(relativePath: string): string {
+export function getVideoSrc(video: Pick<VideoWork, 'id' | 'relativePath'>): string {
   const baseUrl = process.env.NEXT_PUBLIC_VIDEO_BASE_URL?.trim().replace(/\/+$/, '')
-  const encodedSegments = relativePath
+
+  if (baseUrl) {
+    return `${baseUrl}/${encodeURIComponent(`${video.id}.mp4`)}`
+  }
+
+  const encodedSegments = video.relativePath
     .split('/')
     .map(segment => encodeURIComponent(segment))
     .join('/')
-
-  if (baseUrl) {
-    return `${baseUrl}/${encodedSegments}`
-  }
 
   return `/api/media/${encodedSegments}`
 }

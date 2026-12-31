@@ -1,5 +1,6 @@
 # Exclude raw large local media from Vercel deployment bundles.
-# Upload Karya-Video MP4 files to Cloudflare R2 / Vercel Blob and set NEXT_PUBLIC_VIDEO_BASE_URL.
+# Upload files from Karya-Video-Upload to Supabase Storage (bucket karya-video) and set NEXT_PUBLIC_VIDEO_BASE_URL.
 Karya-Video
+Karya-Video-Upload
 my-photo
 anti-slop

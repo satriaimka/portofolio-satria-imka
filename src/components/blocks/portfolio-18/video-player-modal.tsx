@@ -28,7 +28,7 @@ export default function VideoPlayerModal({ video, videos, onSelect, onClose }: V
   const prevVideo = currentIndex > 0 ? videos[currentIndex - 1] : null
   const nextVideo = currentIndex >= 0 && currentIndex < videos.length - 1 ? videos[currentIndex + 1] : null
 
-  const videoSrc = `${getVideoSrc(video.relativePath)}${retryCount > 0 ? `?retry=${retryCount}` : ''}`
+  const videoSrc = `${getVideoSrc(video)}${retryCount > 0 ? `?retry=${retryCount}` : ''}`
   const isPortrait = video.orientation === 'portrait'
 
   useEffect(() => {

@@ -30,6 +30,7 @@ pnpm-debug.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# Raw heavy source media (keep local; host MP4s via Cloudflare R2 / Vercel Blob for Vercel deploys)
+# Raw heavy source media (keep local; host MP4s via Supabase Storage / Cloudflare R2 for Vercel deploys)
 /Karya-Video/
+/Karya-Video-Upload/
 /my-photo/
