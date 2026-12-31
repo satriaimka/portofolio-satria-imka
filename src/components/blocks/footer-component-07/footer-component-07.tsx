@@ -89,7 +89,7 @@ export default function FooterComponent07({ onOpenContact }: FooterComponent07Pr
         </div>
 
         <p className='text-muted-foreground text-sm'>
-          &copy; 2026 {PROFILE.name} · {PROFILE.shortLocation}
+          &copy; 2026 {PROFILE.name}
         </p>
       </div>
     </footer>

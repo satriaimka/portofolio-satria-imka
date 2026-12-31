@@ -306,8 +306,8 @@ export const PHOTOS: Record<string, PhotoItem> = {
   seasideProfile: {
     id: 'seasideProfile',
     src: '/images/photos/satria-seaside-profile.webp',
-    alt: 'Potret samping Satria Imka memakai kemeja biru di dekat perairan terbuka',
-    caption: 'Sore di Tepi Air',
+    alt: 'Potret samping Satria Imka memakai kemeja biru di Pantai Maju PIK 2',
+    caption: 'Pantai Maju PIK 2',
     width: 787,
     height: 1400,
     objectPosition: '50% 68%'
@@ -315,8 +315,8 @@ export const PHOTOS: Record<string, PhotoItem> = {
   cafePortrait: {
     id: 'cafePortrait',
     src: '/images/photos/satria-cafe-portrait.webp',
-    alt: 'Satria Imka duduk santai berkemeja biru di area kafe bernuansa kayu',
-    caption: 'Sesi Santai',
+    alt: 'Satria Imka duduk santai berkemeja biru di kafe Kurasu',
+    caption: 'Kurasu',
     width: 787,
     height: 1400,
     objectPosition: '50% 34%'
@@ -360,8 +360,8 @@ export const PHOTOS: Record<string, PhotoItem> = {
   heritageGate: {
     id: 'heritageGate',
     src: '/images/photos/satria-heritage-gate.webp',
-    alt: 'Satria Imka berfoto di depan gerbang bata merah bergaya arsitektur tradisional',
-    caption: 'Arsitektur Bata Merah',
+    alt: 'Satria Imka berfoto di kawasan TMII',
+    caption: 'TMII',
     width: 1050,
     height: 1400,
     objectPosition: '50% 28%'

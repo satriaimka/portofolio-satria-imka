@@ -380,7 +380,7 @@ export const PIECES: Record<string, PieceType> = {
     image: PHOTOS.cafePortrait.src,
     alt: PHOTOS.cafePortrait.alt,
     objectPosition: PHOTOS.cafePortrait.objectPosition,
-    title: 'Sesi Santai',
+    title: 'Kurasu',
     meta: 'Di luar timeline editing'
   },
   travel: {
@@ -409,7 +409,7 @@ export const PIECES: Record<string, PieceType> = {
       {
         image: PHOTOS.heritageGate.src,
         alt: PHOTOS.heritageGate.alt,
-        caption: 'Gerbang Bata Merah',
+        caption: 'TMII',
         objectPosition: PHOTOS.heritageGate.objectPosition
       }
     ]
