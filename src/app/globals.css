@@ -527,6 +527,25 @@
   transition: opacity 0.4s ease;
 }
 
+/* Signature about-us-page-30 audio/timeline equalizer bars */
+.satria-eq-bar {
+  animation: satria-eq 1.1s ease-in-out infinite;
+}
+
+[data-playing="false"] .satria-eq-bar {
+  animation-play-state: paused;
+}
+
+@keyframes satria-eq {
+  0%,
+  100% {
+    transform: scaleY(0.32);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
 .dark .satria-wave-photo {
   filter: brightness(0.92);
 }
@@ -554,7 +573,8 @@
   .satria-spark-mini,
   .satria-pulse::before,
   .satria-pulse::after,
-  .satria-quote-in {
+  .satria-quote-in,
+  .satria-eq-bar {
     transition: none;
     animation: none;
     clip-path: none;

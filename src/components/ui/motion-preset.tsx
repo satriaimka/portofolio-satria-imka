@@ -46,7 +46,7 @@ function MotionPreset({
   transition = { duration: 0.5, ease: [0.23, 1, 0.32, 1] },
   delay = 0,
   inView = true,
-  inViewMargin = '-24px',
+  inViewMargin = '0px',
   inViewOnce = true,
   blur = false,
   slide = false,
@@ -56,7 +56,7 @@ function MotionPreset({
 }: MotionPresetProps) {
   const ref = React.useRef<HTMLDivElement>(null)
   const isReduced = useReducedMotion()
-  const isInView = useInView(ref, { once: inViewOnce, margin: inViewMargin })
+  const isInView = useInView(ref, { once: inViewOnce, margin: inViewMargin, amount: 'some' })
   const active = !inView || isInView
 
   const hidden: Variant = {}
@@ -65,6 +65,7 @@ function MotionPreset({
   if (blur && !isReduced) {
     hidden.filter = blur === true ? 'blur(10px)' : `blur(${blur})`
     visible.filter = 'blur(0px)'
+    visible.transitionEnd = { filter: 'none' }
   }
 
   if (slide && !isReduced) {
